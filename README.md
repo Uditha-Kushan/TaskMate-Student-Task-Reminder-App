@@ -7,7 +7,7 @@
 
 **Plan Smarter. Stay Organized. Get Things Done.**
 
-<img src="01.png" alt="TaskMate Project Cover" width="30%">
+<img src="01.png" alt="TaskMate Project Cover" width="20%">
 
 
 <br>
